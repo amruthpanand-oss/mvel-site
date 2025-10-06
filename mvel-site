@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>MVEL — Mechanical Ventures Engineering Ltd</title>
+  <meta name="description" content="MVEL provides installation, repair, preventive maintenance, and BOT solutions across refrigeration, electrical & electronics, air systems, industrial machinery, wastewater, and automation/PLC." />
+  <style>
+    :root{
+      --bg:#0f172a;          /* slate-900 */
+      --panel:#111827cc;     /* semi-dark */
+      --metal:#cbd5e1;       /* slate-300 */
+      --text:#e5e7eb;        /* gray-200 */
+      --accent:#38bdf8;      /* sky-400 */
+      --accent2:#94a3b8;     /* slate-400 */
+      --shadow: 0 12px 30px rgba(0,0,0,.35);
+      --radius:18px;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;font-family:Inter,Segoe UI,Roboto,Helvetica,Arial,sans-serif;background:linear-gradient(160deg,#0b1225,#121a2f 60%,#0b1225);color:var(--text);line-height:1.6}
+    .container{max-width:1100px;margin:0 auto;padding:24px}
+    header{position:sticky;top:0;background:rgba(8,12,24,.6);backdrop-filter:blur(8px);z-index:20;border-bottom:1px solid #22304a}
+    .nav{display:flex;align-items:center;justify-content:space-between;gap:16px}
+    .brand{display:flex;align-items:center;gap:12px;font-weight:800;letter-spacing:.5px}
+    .brand .logo{width:40px;height:40px;border-radius:10px;background:linear-gradient(160deg,#1f2937,#374151);display:grid;place-items:center;box-shadow:inset 0 2px 10px #0008,0 8px 20px #0006}
+    .brand .logo svg{width:22px;height:22px;fill:var(--accent)}
+    .brand span{font-size:1.05rem}
+    .cta{display:flex;gap:10px;flex-wrap:wrap}
+    .btn{padding:10px 14px;border-radius:10px;border:1px solid #263247;color:var(--text);background:#121a2f;box-shadow:var(--shadow);text-decoration:none;font-weight:600}
+    .btn.primary{background:linear-gradient(160deg,#1f2c44,#243655);border-color:#2b3c5a}
+    .btn:hover{filter:brightness(1.05)}
+
+    .hero{padding:60px 0;background:radial-gradient(1000px 400px at 20% -10%, #1a253b55, transparent),radial-gradient(800px 400px at 100% 0%, #0ea5e955, transparent)}
+    .hero .wrap{display:grid;grid-template-columns:1.2fr .8fr;gap:28px;align-items:center}
+    .badge{display:inline-flex;gap:8px;align-items:center;background:#0b1324;border:1px solid #22314a;color:#cfeafe;padding:6px 10px;border-radius:999px;font-size:.85rem}
+    h1{margin:14px 0 10px;font-size:2.1rem;line-height:1.2}
+    .sub{color:#cbd5e1;max-width:720px}
+    .card{background:linear-gradient(160deg,#0f172a,#172137);border:1px solid #25324a;border-radius:var(--radius);padding:20px;box-shadow:var(--shadow)}
+    .hero .panel{border-radius:var(--radius);padding:20px;background:linear-gradient(180deg,#0f172a,#0d1426);border:1px dashed #2b3c5a}
+
+    .grid{display:grid;gap:18px}
+    .grid.cols-3{grid-template-columns:repeat(3,1fr)}
+    .grid.cols-2{grid-template-columns:repeat(2,1fr)}
+    @media (max-width: 900px){.hero .wrap{grid-template-columns:1fr}.grid.cols-3{grid-template-columns:1fr}.grid.cols-2{grid-template-columns:1fr}}
+
+    h2{font-size:1.5rem;margin:8px 0 12px}
+    h3{font-size:1.05rem;margin:0 0 8px;color:#cfeafe}
+    ul{padding-left:18px;margin:0}
+    li{margin:4px 0}
+    .icon{width:22px;height:22px;margin-right:8px;vertical-align:-5px;fill:var(--accent)}
+    .section{padding:40px 0}
+
+    .industries .tag{display:inline-block;margin:6px 6px 0 0;padding:8px 12px;border:1px solid #2b3c5a;border-radius:999px;background:#0b1324;color:#d1d5db;font-size:.92rem}
+
+    .footer{padding:26px 0;border-top:1px solid #22314a;background:#0b1324;color:#d1d5db}
+    .phones{font-weight:800;font-size:1.05rem;color:#e6f3ff}
+    .muted{color:#9fb0c7}
+    .divider{height:1px;background:linear-gradient(90deg,transparent,#263247,transparent);margin:18px 0}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <div class="brand">
+        <div class="logo" aria-hidden="true">
+          <!-- simple monogram icon -->
+          <svg viewBox="0 0 24 24" role="img" aria-label="MVEL logo"><path d="M4 18V6a2 2 0 1 1 4 0v12H4zm6 0V9a2 2 0 1 1 4 0v9h-4zm6 0v-6a2 2 0 1 1 4 0v6h-4z"/></svg>
+        </div>
+        <span>MVEL — Mechanical Ventures Engineering Ltd</span>
+      </div>
+      <div class="cta">
+        <a class="btn" href="#services">Services</a>
+        <a class="btn" href="#industries">Industries</a>
+        <a class="btn primary" href="#contact">Contact</a>
+      </div>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="container wrap">
+      <div>
+        <span class="badge">Installation • Repair • Maintenance • BOT</span>
+        <h1>Industrial Engineering you can trust — refrigeration, electrical & electronics, air systems, machinery, wastewater, and PLC automation.</h1>
+        <p class="sub">We deliver end‑to‑end installation, repair, maintenance, and preventive maintenance programs designed to maximize uptime, cut energy costs, and extend equipment life. BOT models available for cold chain, utilities, and environmental systems.</p>
+        <div class="divider"></div>
+        <div class="card">
+          <strong>Quick Contact:</strong>
+          <div class="phones">+256 701 600 786 • 707 778 902 • 758 525 992</div>
+          <div class="muted">Email & website coming soon.</div>
+        </div>
+      </div>
+      <div class="panel">
+        <h3 style="margin-top:0">Core Highlights</h3>
+        <ul>
+          <li>Cold rooms, blast freezers, chillers, compressors, ice plants</li>
+          <li>Air dryers, compressed air systems, filtration, condensate control</li>
+          <li>Power distribution, MCCs, switchgear, solar & hybrid systems</li>
+          <li>Industrial equipment installation, retrofits & overhauls</li>
+          <li>Wastewater treatment plants — design, install, O&M</li>
+          <li>PLC/SCADA automation, IoT monitoring, predictive maintenance</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="services" class="section">
+    <div class="container">
+      <h2>Services & Capabilities</h2>
+      <div class="grid cols-3">
+        <div class="card">
+          <h3>Refrigeration & Cooling</h3>
+          <ul>
+            <li>Design, installation & commissioning</li>
+            <li>Cold rooms, blast freezers, chillers, ice plants</li>
+            <li>Energy optimization & retrofits</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Air Dryers & Compressed Air</h3>
+          <ul>
+            <li>Install & maintenance — dryers, compressors, pneumatics</li>
+            <li>Leak testing, calibration, pressure optimization</li>
+            <li>Filtration & condensate management</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Electrical & Electronics</h3>
+          <ul>
+            <li>Power distribution, MCC, switchgear</li>
+            <li>Automation sensors & instrumentation</li>
+            <li>Solar & hybrid energy systems</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Industrial Machinery</h3>
+          <ul>
+            <li>Process line install & commissioning</li>
+            <li>Overhauls, alignment & vibration analysis</li>
+            <li>Performance monitoring</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Wastewater & Environmental</h3>
+          <ul>
+            <li>WWTP/ETP design, install & O&M</li>
+            <li>Pumping, aeration & sludge handling</li>
+            <li>Compliance & remote monitoring</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Automation & PLC/SCADA</h3>
+          <ul>
+            <li>PLC programming & SCADA integration</li>
+            <li>IoT telemetry & predictive maintenance</li>
+            <li>Legacy upgrades to smart control</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="industries" class="section industries">
+    <div class="container">
+      <h2>Industries Served</h2>
+      <div>
+        <span class="tag">Food Processing & Cold Chain</span>
+        <span class="tag">Aquaculture & Fisheries</span>
+        <span class="tag">Pharmaceutical & Healthcare</span>
+        <span class="tag">Manufacturing & Fabrication</span>
+        <span class="tag">Breweries & Bottling</span>
+        <span class="tag">Agriculture & Agro‑processing</span>
+        <span class="tag">Hospitality & Supermarkets</span>
+        <span class="tag">Waste Management & Water Utilities</span>
+        <span class="tag">Oil, Gas & Energy</span>
+        <span class="tag">Real Estate Developers & Construction</span>
+        <span class="tag">Infrastructure & Industrial Parks</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container grid cols-2">
+      <div class="card">
+        <h3>Preventive Maintenance Programs</h3>
+        <ul>
+          <li>Reduce downtime and operational disruptions</li>
+          <li>Extend asset life & improve reliability</li>
+          <li>Energy & spares optimization with scheduled inspections</li>
+          <li>Detailed documentation & performance reporting</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>BOT (Build‑Operate‑Transfer) Solutions</h3>
+        <ul>
+          <li>Cold chain & refrigeration facilities</li>
+          <li>Wastewater management systems</li>
+          <li>Food processing & industrial utilities</li>
+          <li>Operate to target KPIs, then transfer</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <footer id="contact" class="footer">
+    <div class="container">
+      <h2 style="margin:0 0 6px">Contact</h2>
+      <div class="phones">+256 701 600 786 • 707 778 902 • 758 525 992</div>
+      <div class="muted">Address, email, and website will be added later.</div>
+      <div class="muted" style="margin-top:8px">© <span id="yr"></span> MVEL — Mechanical Ventures Engineering Ltd. All rights reserved.</div>
+    </div>
+  </footer>
+
+  <script>document.getElementById('yr').textContent=new Date().getFullYear()</script>
+</body>
+</html>
